@@ -1,4 +1,12 @@
 Welcome to the war wiki!
 
+Check out the ongoing project status [here](https://github.com/chrispydizzle/war/projects/1)
+
+# Requirements gathering
 - [game rules](https://github.com/chrispydizzle/war/wiki/Game-Rules)
 - [technical guidelines](https://github.com/chrispydizzle/war/wiki/Technical-Guidelines)
+
+# Database Design
+- [Database]
+
+# Additional Considerations
