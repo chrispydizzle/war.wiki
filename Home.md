@@ -7,6 +7,6 @@ Check out the ongoing project status [here](https://github.com/chrispydizzle/war
 - [technical guidelines](https://github.com/chrispydizzle/war/wiki/Technical-Guidelines)
 
 # Database Design
-- [Database]
+- [database](https://github.com/chrispydizzle/war/wiki/Database)
 
 # Additional Considerations
